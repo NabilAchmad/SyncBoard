@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.4", ">= 8.1.4.1"
 gem "propshaft"
 # Use sqlite3 for local dev/test fallback and pg (PostgreSQL) for Neon / production
 gem "sqlite3", ">= 2.1"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.7"
 # Load environment variables from .env files when present
 gem "dotenv-rails"
 # Use the Puma web server [https://github.com/puma/puma]
